@@ -1,5 +1,7 @@
 # solana-token-check
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-raphaelbgr-solana-token-check-aa7516a5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-raphaelbgr-solana-token-check-aa7516a5)
+
 Check a Solana token for rug signs from your terminal or your AI agent. Free, no key, no signup, no dependencies.
 
 ```sh
