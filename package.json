@@ -1,0 +1,14 @@
+{
+  "name": "solana-token-check",
+  "version": "1.0.0",
+  "description": "Free Solana token rug check from the terminal or an AI agent. No key, no signup, no dependencies.",
+  "type": "module",
+  "bin": { "solana-token-check": "check.mjs", "solana-token-check-mcp": "mcp.mjs" },
+  "files": ["check.mjs", "mcp.mjs", "lib.mjs", "SKILL.md"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["solana", "rug-check", "honeypot", "token-safety", "mcp", "x402", "cli", "ai-agents"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/raphaelbgr/solana-token-check.git" },
+  "homepage": "https://getrugshield.com/"
+}
